@@ -8,13 +8,13 @@ Hisse senedi, yatırım fonu, döviz ve altın varlıklarınızı hiçbir bulut 
 
 ## 📥 Güncel Sürümü İndir
 
-Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com)** sayfasından ulaşabilirsiniz.
+Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com/gtanis/Tanis-Portfoy-Dagitim/releases/tag/guncel)** sayfasından ulaşabilirsiniz.
 
 ### 🖥️ Masaüstü Sürümleri
 
-* **Windows (Microsoft Store — Önerilen):** [Microsoft Store Üzerinden İndir](https://microsoft.com)
+* **Windows (Microsoft Store — Önerilen):** [Microsoft Store Üzerinden İndir](https://apps.microsoft.com/detail/9NHQQKPB25T5)
 * **Windows (`TanisPortfoy_Setup.exe`):** Standart kurulum sihirbazıdır. Uygulama verileriniz kurulum dizinindeki `Veriler/` klasöründe yerel ve güvenli olarak saklanır.
-* **Linux (Snap Store — Önerilen):** [Snap Store Üzerinden İndir](https://snapcraft.io) (`sudo snap install tanis-portfoy`)
+* **Linux (Snap Store — Önerilen):** [Snap Store Üzerinden İndir](https://snapcraft.io/tanis-portfoy) (`sudo snap install tanis-portfoy`)
 * **Linux (`tanisportfoy_linux_setup.run`):** Otomatik kurulum betiğidir. Uygulamayı sabit bir dizine kurarak verilerinizin `Veriler/` klasöründe güvenle saklanmasını sağlar.
 
 ### 📱 Android Sürümü
