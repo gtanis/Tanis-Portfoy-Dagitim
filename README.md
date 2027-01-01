@@ -8,7 +8,7 @@ Hisse senedi, yatırım fonu, döviz ve altın varlıklarınızı hiçbir bulut 
 
 ## 📥 Güncel Sürümü İndir
 
-Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com/gtanis/Tanis-Portfoy-Dagitim)** sayfasından ulaşabilirsiniz.
+Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com)** sayfasından ulaşabilirsiniz.
 
 <p align="left">
   <a href="MICROSOFT_STORE_LINKINIZ">
