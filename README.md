@@ -10,8 +10,6 @@ Hisse senedi, yatırım fonu, döviz ve altın varlıklarınızı hiçbir bulut 
 
 Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com)** sayfasından ulaşabilirsiniz.
 
-[![Microsoft Store](https://shields.io)](https://microsoft.com)
-[![Snap Store](https://shields.io)](https://snapcraft.io)
 [![GitHub Releases](https://shields.io)](https://github.com)
 
 <p align="left">
