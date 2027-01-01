@@ -8,7 +8,17 @@ Hisse senedi, yatırım fonu, döviz ve altın varlıklarınızı hiçbir bulut 
 
 ## 📥 Güncel Sürümü İndir
 
-Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com/gtanis/Tanis-Portfoy-Dagitim/releases/tag/guncel)** sayfasından ulaşabilirsiniz.
+Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Releases)](https://github.com)** sayfasından ulaşabilirsiniz.
+
+<p align="left">
+  <a href="https://microsoft.com">
+    <img src="https://microsoft.com" width="180" alt="Microsoft Store'dan Edinin" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://snapcraft.io">
+    <img src="https://snapcraft.io" width="180" alt="Snap Store'dan Edinin" />
+  </a>
+</p>
 
 ### 🖥️ Masaüstü Sürümleri
 
