@@ -12,13 +12,18 @@ Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Relea
 
 <p align="left">
   <a href="https://microsoft.com">
-    <img src="https://microsoft.com" width="180" alt="Microsoft Store'dan Edinin" />
+    <img src="https://shields.io" alt="Microsoft Store'dan Edinin" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="https://snapcraft.io">
-    <img src="https://snapcraft.io" width="180" alt="Snap Store'dan Edinin" />
+    <img src="https://shields.io" alt="Snap Store'dan Edinin" />
+  </a>
+  &nbsp;
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="Tüm Sürümler" />
   </a>
 </p>
+
 
 ### 🖥️ Masaüstü Sürümleri
 
