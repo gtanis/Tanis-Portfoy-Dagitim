@@ -15,12 +15,12 @@ Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Relea
 [![GitHub Releases](https://shields.io)](https://github.com)
 
 <p align="left">
-  <a href="BURAYA_15_SATIRDAKI_MICROSOFT_STORE_LINKINI_YAPISTIRIN">
-    <img src="ms-store.png" alt="Microsoft Store'dan İndirin" />
+  <a href="MICROSOFT_STORE_LINKINIZ">
+    <img src="assets/ms-store.png" alt="Microsoft Store'dan İndirin" />
   </a>
   &nbsp;&nbsp;
-  <a href="BURAYA_17_SATIRDAKI_SNAP_STORE_LINKINI_YAPISTIRIN">
-    <img src="snap-store.png" alt="Snap Store'dan Edinin" />
+  <a href="SNAP_STORE_LINKINIZ">
+    <img src="assets/snap-store.png" alt="Snap Store'dan Edinin" />
   </a>
 </p>
 
