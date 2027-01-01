@@ -16,11 +16,11 @@ Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Relea
 
 <p align="left">
   <a href="MICROSOFT_STORE_LINKINIZ">
-    <img src="ms-store.png" alt="Microsoft Store'dan İndirin" />
+    <img src="../Tanis-Portfoy/raw/main/ms-store.png" alt="Microsoft Store'dan İndirin" />
   </a>
   &nbsp;&nbsp;
   <a href="SNAP_STORE_LINKINIZ">
-    <img src="snap-store.png" alt="Snap Store'dan Edinin" />
+    <img src="../Tanis-Portfoy/raw/main/snap-store.png" alt="Snap Store'dan Edinin" />
   </a>
 </p>
 
