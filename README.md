@@ -14,6 +14,10 @@ Tüm platformlar için en güncel kurulum dosyalarına **[Güncel Sürüm (Relea
 [![Snap Store](https://shields.io)](https://snapcraft.io)
 [![GitHub Releases](https://shields.io)](https://github.com)
 
+<a href="https://microsoft.com" target="_self" >
+	<img src="https://microsoft.com" width="145"/>
+</a>
+
 ### 🖥️ Masaüstü Sürümleri
 
 * **Windows (Microsoft Store — Önerilen):** [Microsoft Store Üzerinden İndir](https://apps.microsoft.com/detail/9NHQQKPB25T5)
